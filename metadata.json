@@ -1,0 +1,6 @@
+{
+  "name": "Custom Shirt Studio",
+  "description": "Create custom apparel designs with SVG vectors, realistic shirt mockups (Bella+Canvas, Gildan, hoodies), customizable garment colors, and design saving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

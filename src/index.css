@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #eef2f3;
+    background-image: 
+      radial-gradient(at 0% 0%, #d1e1f5 0px, transparent 50%),
+      radial-gradient(at 100% 0%, #f7d6e0 0px, transparent 50%),
+      radial-gradient(at 100% 100%, #e1d5f2 0px, transparent 50%),
+      radial-gradient(at 0% 100%, #fdf5e6 0px, transparent 50%);
+    background-attachment: fixed;
+    color: #1e293b;
+    min-height: 100vh;
+  }
+}
+
+/* Custom scrollbars for glass panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.4);
+  border-radius: 9999px;
+  backdrop-filter: blur(4px);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(99, 102, 241, 0.6);
+}
